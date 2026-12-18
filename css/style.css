@@ -538,8 +538,8 @@ ul, ol { padding: 0; list-style: none; }
   padding: clamp(24px, 2.5vw, calc(36 * var(--u))) clamp(24px, 2.5vw, calc(36 * var(--u))) clamp(28px, 2.8vw, calc(40 * var(--u)));
   display: flex; flex-direction: column; gap: clamp(18px, 1.9vw, calc(28 * var(--u)));
 }
-.float-icon { width: 56px; height: 56px; display: grid; place-items: center; align-self: flex-start; }
-.float-icon img { max-width: none; height: auto; }
+.float-icon { display: block; align-self: flex-start; }
+.float-icon img { width: max(60px, calc(87 * var(--u))); height: auto; max-width: none; }
 .float-y4 { animation: floatY4 5s ease-in-out infinite; }
 .float-y5 { animation: floatY5 5s ease-in-out infinite; }
 .float-y3 { animation: floatY3 5s ease-in-out infinite; }
@@ -690,7 +690,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .gallery__title.in-view::before { transform: scaleX(1); }
 .gallery .lead { margin-top: 14px; max-width: calc(1239 * var(--u)); }
-.gallery__sponsor { margin-top: 14px; font-weight: 500; font-size: clamp(16px, 1.52vw, calc(22 * var(--u))); }
+.gallery__sponsor { margin-top: 14px; font-weight: 500; color: #7b6947; font-size: clamp(16px, 1.52vw, calc(22 * var(--u))); }
 .carousel { position: relative; margin-top: clamp(28px, 3vw, calc(44 * var(--u))); z-index: 3; }
 .carousel { overflow: hidden; --ch: max(200px, calc(444 * var(--u))); }
 .carousel__track {
@@ -715,7 +715,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 .carousel:hover .carousel__btn, .carousel__btn:focus-visible { opacity: 1; }
 .carousel__btn:hover { background: #fff; }
-.gallery__date { margin-top: 20px; font-size: 18px; display: flex; align-items: center; gap: 12px; justify-content: center; }
+.gallery__date { margin-top: 20px; font-size: 18px; display: flex; align-items: center; gap: 12px; justify-content: flex-start; }
 .gallery__date::before { content: ""; width: 28px; height: 2px; background: var(--gold); }
 
 /* credits + footer */
