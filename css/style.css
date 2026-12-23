@@ -116,6 +116,13 @@ ul, ol { padding: 0; list-style: none; }
   will-change: transform;
   animation: buildingRise 1.6s .3s var(--ease-out) both;
 }
+/* logos sit inside the background layer so they zoom with it; Imam on the left, college on the right */
+.cover__logo { position: absolute; top: calc(96 * var(--u)); height: auto; }
+.cover__logo--imam    { left:  calc(100 * var(--u)); width: calc(68 * var(--u)); top: calc(99 * var(--u)); }
+.cover__logo--imam-r  { right: calc(100 * var(--u)); width: calc(68 * var(--u)); top: calc(99 * var(--u)); }
+/* college name sits beside the right emblem, bottom-aligned with it (proportions from the official lockup) */
+.cover__logo--college { right: calc(176 * var(--u)); width: calc(86 * var(--u)); top: calc(173 * var(--u)); }
+
 .cover__tagline, .cover__year {
   position: absolute;
   top: calc(782 * var(--u));
