@@ -118,8 +118,8 @@ ul, ol { padding: 0; list-style: none; }
 }
 /* logos sit inside the background layer so they zoom with it; Imam on the left, college on the right */
 .cover__logo { position: absolute; top: calc(96 * var(--u)); height: auto; }
-.cover__logo--lockup  { left:  calc(100 * var(--u)); width: calc(150 * var(--u)); top: calc(94 * var(--u)); }
-.cover__logo--college { right: calc(100 * var(--u)); width: calc(150 * var(--u)); top: calc(97 * var(--u)); }
+.cover__logo--imam    { left:  calc(100 * var(--u)); width: calc(72 * var(--u)); top: calc(94 * var(--u)); }
+.cover__logo--lockup  { right: calc(100 * var(--u)); width: calc(150 * var(--u)); top: calc(94 * var(--u)); }
 
 .cover__tagline, .cover__year {
   position: absolute;
