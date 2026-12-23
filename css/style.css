@@ -495,7 +495,7 @@ ul, ol { padding: 0; list-style: none; }
   position: relative;
 }
 /* the next section's top wave rises into this band: keep the text clear of it */
-.quote--before-wave { padding-bottom: calc(var(--pad-y) + 300 * var(--u)); }
+.quote--before-wave { padding-bottom: calc(var(--pad-y) + 110 * var(--u)); }
 .quote__text {
   font-weight: 800; font-size: var(--fs-h1); line-height: 1.25; color: #fff;
 }
